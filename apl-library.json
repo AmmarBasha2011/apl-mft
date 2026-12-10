@@ -3,7 +3,7 @@
  "package": "mft",
  "version": "1.0.0",
  "title": "مكتبة mft للغة APL",
- "description": "مكتبة mft للغة APL. كلمات عربية للغة APL تلف حزمة mft.",
+ "description": "تحليل جدول الملفات الرئيسي في NTFS بأسماء عربية: السمات وتكرار المدخلات.",
  "entry": "mft_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
